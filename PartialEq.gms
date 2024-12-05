@@ -63,11 +63,11 @@ EQ_PB .. Tr =e= QD - QS;
 EQ_P ..   P =e= PB * (1 + tau);
 
 * Initialize variable
-QS.L = QS0;
-QD.L = QD0;
-Tr.L = Tr0;
-PB.L = PB0;
-P.L  = P0;
+QS.l = QS0;
+QD.l = QD0;
+Tr.l = Tr0;
+PB.l = PB0;
+P.l  = P0;
 
 * Model's definition: the model contains all equations
 Model PE / all /;
