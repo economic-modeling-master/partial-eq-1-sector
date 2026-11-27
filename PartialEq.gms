@@ -1,6 +1,8 @@
 $title Open economy 1 sector partial equilibrium model
 * Model calibrated in levels
 
+option cns = conopt;
+
 * Declaration of parameters
 Parameters
 * Exogenous parameters
